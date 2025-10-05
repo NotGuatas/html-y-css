@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AdminExpress  </title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="shell" role="main">
+    <section class="grid" aria-label="Login">
+      <div class="brand">
+        <h1>AdminExpress</h1>
+      </div>
+
+      <div class="panel">
+        <div class="card">
+          <h2>Let’s Sign In 👋</h2>
+          <p class="lead">Ingresa tus credenciales para continuar con tu cuenta.</p>
+
+          <form action="#" method="post" novalidate>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" placeholder="••••••••" minlength="6" required>
+            </div>
+
+            <div class="row">
+              <label style="display:flex;align-items:center;gap:8px;">
+                <input type="checkbox" name="remember"> Recuérdame
+              </label>
+              <a href="#">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <button class="btn" type="submit">Sign in</button>
+          </form>
+
+          <p class="muted">¿No tienes cuenta? <a href="#">Sign up</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
